@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en" data-theme="night" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      (function () {
+        try {
+          var stored = window.localStorage.getItem('builin_theme_mode_v1');
+          var mode = stored === 'light' ? 'light' : 'night';
+          var root = document.documentElement;
+          root.dataset.theme = mode;
+          root.classList.toggle('dark', mode === 'night');
+          root.style.colorScheme = mode === 'light' ? 'light' : 'dark';
+        } catch (e) {}
+      })();
+    </script>
+    <title>BUI LIN — Future System Engineer &amp; SNAC Student</title>
+    <meta
+      name="description"
+      content="Portfolio of BUI LIN, a Level 2 System Network Administration & Cybersecurity student at Passerelles Numériques Cambodia building reliable IT infrastructure."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="BUI LIN Portfolio" />
+    <meta property="og:title" content="BUI LIN — Future System Engineer &amp; SNAC Student" />
+    <meta
+      property="og:description"
+      content="Explore practical networking, Windows Server, Linux administration, and web projects by BUI LIN at Passerelles Numériques Cambodia."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="BUI LIN — Future System Engineer &amp; SNAC Student" />
+    <meta
+      name="twitter:description"
+      content="Portfolio of BUI LIN — Building Systems. Connecting Networks. Securing Technology. Small Steps, Big Goals."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Khmer:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "BUI LIN",
+        "jobTitle": "Future System Engineer | SNAC Student | IT Enthusiast",
+        "alumniOf": {
+          "@type": "EducationalOrganization",
+          "name": "Passerelles Numériques Cambodia (PNC)"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "Cambodia"
+        },
+        "sameAs": [
+          "https://github.com/builin-cmd",
+          "https://www.linkedin.com/in/bui-lin-snac/",
+          "https://www.facebook.com/harsh.bui.2025",
+          "https://t.me/linbuiSNAC"
+        ],
+        "knowsAbout": [
+          "System Engineering",
+          "System Administration",
+          "Network Engineering",
+          "Cybersecurity",
+          "Linux Administration",
+          "Windows Server Administration"
+        ]
+      }
+    </script>
+  </head>
+  <body class="bg-[#080D1A] text-[#F8FAFC] antialiased selection:bg-[#2563EB]/30 selection:text-[#F8FAFC]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,61 @@
+{
+  "portraitUrl": null,
+  "projectScreenshots": {
+    "snac-group-3-network": []
+  },
+  "certificates": [
+    {
+      "id": "cert-ccna-intro-networks",
+      "title": "CCNA: Introduction to Networks",
+      "organization": "Cisco Networking Academy (offered by Passerelles numériques Cambodia)",
+      "date": "06 Sep 2026",
+      "category": "Professional Certificate",
+      "specialty": "Networking",
+      "track": "Networking & Security",
+      "credentialId": "98727287-80d3-40ec-a828-ce0e8f4a13f9"
+    },
+    {
+      "id": "cert-intro-cybersecurity",
+      "title": "Introduction to Cybersecurity",
+      "organization": "Cisco Networking Academy",
+      "date": "22 Nov 2026",
+      "category": "Professional Certificate",
+      "specialty": "Cybersecurity",
+      "track": "Networking & Security",
+      "credentialId": "e65a0d88-6297-4e52-bc28-86fdc57d3b2c"
+    },
+    {
+      "id": "cert-intro-modern-ai",
+      "title": "Introduction to Modern AI",
+      "organization": "Cisco Networking Academy",
+      "date": "26 Nov 2026",
+      "category": "Training Certificate",
+      "specialty": "Emerging Tech",
+      "track": "Training & Events",
+      "credentialId": "303f2acd-e49f-4718-89bb-687b981c816c"
+    },
+    {
+      "id": "cert-redhat-rh104",
+      "title": "Red Hat Training: Getting Started with Linux Fundamentals (RH104 - RHA) - Ver. 9.1",
+      "organization": "Red Hat Training",
+      "date": "September 29, 2026",
+      "category": "Workshop Participation",
+      "specialty": "Linux",
+      "track": "Linux & SysAdmin",
+      "creditHours": 16,
+      "verificationUrl": "https://www.credly.com/badges/028ff715-b2b9-454f-a94f-93674952d5ce"
+    },
+    {
+      "id": "cert-redhat-rh124",
+      "title": "Red Hat System Administration I (RH124 - RHA) - Ver. 10",
+      "organization": "Red Hat Training",
+      "date": "November 16, 2026",
+      "category": "Professional Certificate",
+      "specialty": "Linux System Administration",
+      "track": "Linux & SysAdmin",
+      "creditHours": 40,
+      "verificationUrl": "https://www.credly.com/badges/7aa0f1c0-2cb1-4582-9222-61a9f00bd736"
+    }
+  ],
+  "certificatesInitialized": true
+}
